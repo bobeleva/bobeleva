@@ -17,7 +17,7 @@ close, indemnities and warranties, an earn-out or the 100-day plan. I work for t
 
 **Upstream**
 
-Written by Claude, sent under my name; see *Who writes the code* below.
+Made with Claude; see *Working with Claude* below.
 
 <!-- upstream:start -->
 
@@ -38,12 +38,13 @@ Pull requests to projects I don't own, listed from the GitHub API by a nightly j
 
 <!-- upstream:end -->
 
-**Who writes the code**
+**Working with Claude**
 
-Here and upstream, an AI coding assistant (Claude) writes the code, the tests and the descriptions, and runs
-the checks. I decide which contributions go ahead, read what goes out and put my name on it. Each upstream
-pull request says so. "Who checked it?" is the question I have put to every system I signed off, so here is
-my answer for this work: the project's own tests, my reading before anything is sent and, upstream, the
-maintainers' review before anything is merged.
+Here and upstream I work with Claude, an AI coding assistant, as a partner. We choose the problem together;
+Claude writes the code, the tests and the descriptions and runs the checks; I approve everything before it goes
+out and answer for it under my name. Each upstream pull request says in its body what Claude did.
+"Who checked it?" is the question I have put to every system I signed off, so here is my answer for this work:
+the project's own tests, my reading before anything is sent and, upstream, the maintainers' review before
+anything is merged.
 
 [rotormachine.com](https://rotormachine.com) · anastasia@bobeleva.com
