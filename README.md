@@ -1,0 +1,49 @@
+Since 2012 my work has been checking systems against what is said about them: first as a tester accepting
+releases, then building and leading quality functions at VK and in Yandex Advertising. From January 2027 I take
+the same check into deals. Technical due diligence: what it is likely to cost the buyer to fix the code, the
+infrastructure and the gaps in the team, and where each finding lands in the deal: the price, conditions to
+close, indemnities and warranties, an earn-out or the 100-day plan. I work for the buyer, not the deal.
+
+**My repositories**
+
+- [planted](https://github.com/bobeleva/planted): a ground-truth bench for scanners that inventory
+  cryptography. Nine cases (TLS servers, keys on disk, Java keystores, Kubernetes Secrets, ConfigMaps and a
+  kubeconfig, Python and Node code) with known keys, certificates and settings planted in them; a scanner's
+  findings are scored against what is actually there.
+- [tabla](https://github.com/bobeleva/tabla): the sample due diligence memo from
+  [rotormachine.com](https://rotormachine.com) (Rotormachine, the target in it, is fictional; Rotormachine
+  Labs is not) kept as data. Findings, fix costs and deal routes are records; the figures and lists the memo
+  derives are rebuilt from them, and CI fails when one differs from the memo.
+
+**Upstream**
+
+Written by Claude, sent under my name; see *Who writes the code* below.
+
+<!-- upstream:start -->
+
+Pull requests to projects I don't own, listed from the GitHub API by a nightly job.
+
+*Merged*
+
+- [pysmt/pysmt #916](https://github.com/pysmt/pysmt/pull/916) — Stop get\_values() recursing in SmtLibBasicSolver (#904) (merged 2026-12-15)
+- [boxed/mutmut #692](https://github.com/boxed/mutmut/pull/692) — fix(trampoline): keep \_\_defaults\_\_ and \_\_kwdefaults\_\_ of mutated functions (merged 2026-12-14)
+
+*Open*
+
+- [cbomkit/cbomkit-theia #299](https://github.com/cbomkit/cbomkit-theia/pull/299) — fix(certificates): read TRUSTED and X509 CERTIFICATE PEM blocks (opened 2026-12-17)
+- [cbomkit/cbomkit-theia #297](https://github.com/cbomkit/cbomkit-theia/pull/297) — fix(pem): find PEM blocks embedded in YAML and JSON (opened 2026-12-16)
+- [openvex/vexctl #533](https://github.com/openvex/vexctl/pull/533) — Pin undated statements to the document timestamp in `vexctl add` (opened 2026-12-16)
+- [spdx/tools-python #927](https://github.com/spdx/tools-python/pull/927) — \[issue-926\] fix rdf parser: parse package homepage "NOASSERTION" and "NONE" correctly (opened 2026-12-15)
+- [CycloneDX/cyclonedx-python-lib #1099](https://github.com/CycloneDX/cyclonedx-python-lib/pull/1099) — feat/buf?: XML (de)serialization of `Ikev2TransformTypes` bom-ref lists (opened 2026-12-15)
+
+<!-- upstream:end -->
+
+**Who writes the code**
+
+Here and upstream, an AI coding assistant (Claude) writes the code, the tests and the descriptions, and runs
+the checks. I decide which contributions go ahead, read what goes out and put my name on it. Each upstream
+pull request says so. "Who checked it?" is the question I have put to every system I signed off, so here is
+my answer for this work: the project's own tests, my reading before anything is sent and, upstream, the
+maintainers' review before anything is merged.
+
+[rotormachine.com](https://rotormachine.com) · anastasia@bobeleva.com
