@@ -25,19 +25,24 @@ Pull requests to projects I don't own, listed from the GitHub API by a nightly j
 
 *Merged*
 
+- [cbomkit/cbomkit-theia #299](https://github.com/cbomkit/cbomkit-theia/pull/299) — fix(certificates): read TRUSTED and X509 CERTIFICATE PEM blocks (merged 2026-12-18)
+- [cbomkit/cbomkit-theia #297](https://github.com/cbomkit/cbomkit-theia/pull/297) — fix(pem): find PEM blocks embedded in YAML and JSON (merged 2026-12-18)
 - [XML-Security/signxml #313](https://github.com/XML-Security/signxml/pull/313) — Name exclusive c14n in XAdES SignedProperties and KeyInfo references (merged 2026-12-18)
 - [pysmt/pysmt #916](https://github.com/pysmt/pysmt/pull/916) — Stop get\_values() recursing in SmtLibBasicSolver (#904) (merged 2026-12-15)
 - [boxed/mutmut #692](https://github.com/boxed/mutmut/pull/692) — fix(trampoline): keep \_\_defaults\_\_ and \_\_kwdefaults\_\_ of mutated functions (merged 2026-12-14)
 
 *Open*
 
+- [npm/cli #10492](https://github.com/npm/cli/pull/10492) — fix(sbom): make SPDX output pass SPDX 2.3 validation (opened 2026-12-18)
+- [python-openxml/python-docx #1678](https://github.com/python-openxml/python-docx/pull/1678) — fix: write zip members with a fixed 1980-01-01 timestamp (opened 2026-12-18)
+- [python-openxml/python-docx #1677](https://github.com/python-openxml/python-docx/pull/1677) — parfmt: add ParagraphFormat.bidi (opened 2026-12-18)
+- [python-openxml/python-docx #1676](https://github.com/python-openxml/python-docx/pull/1676) — fix: include text of inline content controls in Paragraph.text (opened 2026-12-18)
+- [opensanctions/followthemoney #430](https://github.com/opensanctions/followthemoney/pull/430) — ftm map / map-csv: fail when the mapping file contains no queries (opened 2026-12-18)
 - [pudo/prefixdate #6](https://github.com/pudo/prefixdate/pull/6) — Read dates written with non-ASCII decimal digits (opened 2026-12-18)
 - [LibraryOfCongress/bagit-python #213](https://github.com/LibraryOfCongress/bagit-python/pull/213) — Find payload files by normalized name when validating checksums (opened 2026-12-18)
 - [data-privacy-stack/presidio #2656](https://github.com/data-privacy-stack/presidio/pull/2656) — Add Qatar ID number recognizer (QA\_QID) (opened 2026-12-18)
 - [data-privacy-stack/presidio #2655](https://github.com/data-privacy-stack/presidio/pull/2655) — Add Greek AFM and AMKA recognizers (GR\_AFM, GR\_AMKA) (opened 2026-12-18)
 - [data-privacy-stack/presidio #2654](https://github.com/data-privacy-stack/presidio/pull/2654) — Add Cyprus Tax Identification Code recognizer (CY\_TIC) (opened 2026-12-18)
-- [cbomkit/cbomkit-theia #299](https://github.com/cbomkit/cbomkit-theia/pull/299) — fix(certificates): read TRUSTED and X509 CERTIFICATE PEM blocks (opened 2026-12-17)
-- [cbomkit/cbomkit-theia #297](https://github.com/cbomkit/cbomkit-theia/pull/297) — fix(pem): find PEM blocks embedded in YAML and JSON (opened 2026-12-16)
 - [openvex/vexctl #533](https://github.com/openvex/vexctl/pull/533) — Pin undated statements to the document timestamp in `vexctl add` (opened 2026-12-16)
 - [spdx/tools-python #927](https://github.com/spdx/tools-python/pull/927) — \[issue-926\] fix rdf parser: parse package homepage "NOASSERTION" and "NONE" correctly (opened 2026-12-15)
 - [CycloneDX/cyclonedx-python-lib #1099](https://github.com/CycloneDX/cyclonedx-python-lib/pull/1099) — feat/buf?: XML (de)serialization of `Ikev2TransformTypes` bom-ref lists (opened 2026-12-15)
