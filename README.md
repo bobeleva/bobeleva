@@ -33,6 +33,7 @@ Pull requests to projects I don't own, listed from the GitHub API by a nightly j
 
 *Open*
 
+- [prowler-cloud/prowler #13881](https://github.com/prowler-cloud/prowler/pull/13881) — fix(aws): correct the title and links of kms\_key\_not\_publicly\_accessible (opened 2026-12-19)
 - [npm/cli #10492](https://github.com/npm/cli/pull/10492) — fix(sbom): make SPDX output pass SPDX 2.3 validation (opened 2026-12-18)
 - [python-openxml/python-docx #1678](https://github.com/python-openxml/python-docx/pull/1678) — fix: write zip members with a fixed 1980-01-01 timestamp (opened 2026-12-18)
 - [python-openxml/python-docx #1677](https://github.com/python-openxml/python-docx/pull/1677) — parfmt: add ParagraphFormat.bidi (opened 2026-12-18)
