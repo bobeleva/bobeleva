@@ -10,10 +10,10 @@ close, indemnities and warranties, an earn-out or the 100-day plan. I work for t
   cryptography. Nine cases (TLS servers, keys on disk, Java keystores, Kubernetes Secrets, ConfigMaps and a
   kubeconfig, Python and Node code) with known keys, certificates and settings planted in them; a scanner's
   findings are scored against what is actually there.
-- [tabla](https://github.com/bobeleva/tabla): the sample due diligence memo from
-  [rotormachine.com](https://rotormachine.com) (Rotormachine, the target in it, is fictional; Rotormachine
-  Labs is not) kept as data. Findings, fix costs and deal routes are records; the figures and lists the memo
-  derives are rebuilt from them, and CI fails when one differs from the memo.
+- [tabla](https://github.com/bobeleva/tabla.tech): the sample due diligence memo from
+  [rotormachine.com](https://rotormachine.com) (the target in it is fictional) kept as data. Findings, fix
+  costs and deal routes are records; the figures and lists the memo derives are rebuilt from them, and CI
+  fails when one differs from the memo.
 
 **Upstream**
 
@@ -52,11 +52,14 @@ Pull requests to projects I don't own, listed from the GitHub API by a nightly j
 
 **Working with Claude**
 
-Here and upstream I work with Claude, an AI coding assistant, as a partner. We choose the problem together;
-Claude writes the code, the tests and the descriptions and runs the checks; I approve everything before it goes
-out and answer for it under my name. Each upstream pull request says in its body what Claude did.
-"Who checked it?" is the question I have put to every system I signed off, so here is my answer for this work:
-the project's own tests, my reading before anything is sent and, upstream, the maintainers' review before
-anything is merged.
+Here and upstream I work with Claude, an AI coding assistant, as a partner. We choose the problems together,
+and I set what counts as checked; Claude writes the code, the tests and the descriptions; nothing goes out
+until I have read it, and I answer for it under my name. Each upstream pull request says in its body what
+Claude did.
+
+"Who checked it?" is the question I have put to every system I signed off, so here is my answer for this work.
+Before a maintainer sees a change, it is reproduced on the project's current code, run through the project's
+own tests and checked by a separate review session that has not seen the work and tries to refute it. Then I
+read the final text.
 
 [rotormachine.com](https://rotormachine.com) · anastasia@bobeleva.com
