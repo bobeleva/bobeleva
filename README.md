@@ -1,8 +1,8 @@
-Since 2012 my work has been checking systems against what is said about them: first as a tester accepting
-releases, then building and leading quality functions at VK and in Yandex Advertising. From January 2027 I take
-the same check into deals. Technical due diligence: what it is likely to cost the buyer to fix the code, the
-infrastructure and the gaps in the team, and where each finding lands in the deal: the price, conditions to
-close, indemnities and warranties, an earn-out or the 100-day plan. I work for the buyer, not the deal.
+Since 2012 my work has been checking systems against what is said about them: first as a test engineer signing off
+releases, then building and leading quality functions at VK, in Yandex Advertising and at JetBrains. From January
+2027 I take the same check into deals. Technical due diligence: what it is likely to cost the buyer to fix the
+code, the infrastructure and the gaps in the team, and where each finding lands in the deal: the price, conditions
+to close, indemnities and warranties, an earn-out or the 100-day plan. I work for the buyer, not the deal.
 
 **My repositories**
 
@@ -67,4 +67,4 @@ Before a maintainer sees a change, it is reproduced on the project's current cod
 own tests and checked by a separate review session that has not seen the work and tries to refute it. Then I
 read the final text.
 
-[rotormachine.com](https://rotormachine.com) · anastasia@bobeleva.com
+[rotormachine.com](https://rotormachine.com)
