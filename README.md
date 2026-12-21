@@ -6,10 +6,10 @@ close, indemnities and warranties, an earn-out or the 100-day plan. I work for t
 
 **My repositories**
 
-- [planted](https://github.com/bobeleva/planted): known keys, certificates and settings planted in nine cases (TLS
-  servers, keys on disk, Java keystores, Kubernetes Secrets, ConfigMaps and a kubeconfig, Python and Node code), each
-  checked inside its image. A scanner's findings are scored by what it found and where. v0 measures what a tool
-  finds, not what it invents: there are no decoys yet, so the scores do not rank tools.
+- [planted](https://github.com/bobeleva/planted): known keys, certificates and settings planted in containerised
+  cases (TLS servers, keys on disk, Java keystores, Kubernetes Secrets, ConfigMaps and a kubeconfig, Python and Node
+  code), each checked inside its image. A scanner's findings are scored by what it found and where. v0 measures what
+  a tool finds, not what it invents: there are no decoys yet, so the scores do not rank tools.
 - [tabla](https://github.com/bobeleva/tabla.tech): the evidence of a case kept as a journal, designed so that the
   handling of evidence can be shown to be forensically sound: every record, file and copy given out is a signed,
   chained event, and a checkpoint across the journals can be stamped by a time-stamping authority. Its first case is
