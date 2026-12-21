@@ -12,9 +12,9 @@ close, indemnities and warranties, an earn-out or the 100-day plan. I work for t
   finds, not what it invents: there are no decoys yet, so the scores do not rank tools.
 - [tabla](https://github.com/bobeleva/tabla.tech): the evidence of a case kept as a journal, designed so that the
   handling of evidence can be shown to be forensically sound: every record, file and copy given out is a signed,
-  chained event, and a point over the journals can be stamped by a time-stamping authority. Its first case is the
-  sample due diligence memo from [rotormachine.com](https://rotormachine.com) (the target in it is fictional); the
-  figures the memo derives are rebuilt from the records, and CI fails when one differs.
+  chained event, and a checkpoint across the journals can be stamped by a time-stamping authority. Its first case is
+  the sample due diligence memo from [rotormachine.com](https://rotormachine.com) (the target in it is fictional);
+  the figures the memo derives are rebuilt from the records, and CI fails when one differs.
 
 **Upstream**
 
