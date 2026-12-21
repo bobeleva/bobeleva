@@ -33,6 +33,9 @@ Pull requests to projects I don't own, listed from the GitHub API by a nightly j
 
 *Open*
 
+- [aboutcode-org/scancode-toolkit #5674](https://github.com/aboutcode-org/scancode-toolkit/pull/5674) — Include top-level dependencies in CycloneDX output #3878 (opened 2026-12-21)
+- [XML-Security/signxml #358](https://github.com/XML-Security/signxml/pull/358) — Raise InvalidInput when an RSA or EC key does not match the signature method (opened 2026-12-21)
+- [LibraryOfCongress/bagit-python #214](https://github.com/LibraryOfCongress/bagit-python/pull/214) — Select the Ruff rules explicitly so the CI lint job passes (opened 2026-12-21)
 - [prowler-cloud/prowler #13881](https://github.com/prowler-cloud/prowler/pull/13881) — fix(aws): correct the title and links of kms\_key\_not\_publicly\_accessible (opened 2026-12-19)
 - [npm/cli #10492](https://github.com/npm/cli/pull/10492) — fix(sbom): make SPDX output pass SPDX 2.3 validation (opened 2026-12-18)
 - [python-openxml/python-docx #1678](https://github.com/python-openxml/python-docx/pull/1678) — fix: write zip members with a fixed 1980-01-01 timestamp (opened 2026-12-18)
@@ -46,7 +49,7 @@ Pull requests to projects I don't own, listed from the GitHub API by a nightly j
 - [data-privacy-stack/presidio #2654](https://github.com/data-privacy-stack/presidio/pull/2654) — Add Cyprus Tax Identification Code recognizer (CY\_TIC) (opened 2026-12-18)
 - [openvex/vexctl #533](https://github.com/openvex/vexctl/pull/533) — Pin undated statements to the document timestamp in `vexctl add` (opened 2026-12-16)
 - [spdx/tools-python #927](https://github.com/spdx/tools-python/pull/927) — \[issue-926\] fix rdf parser: parse package homepage "NOASSERTION" and "NONE" correctly (opened 2026-12-15)
-- [CycloneDX/cyclonedx-python-lib #1099](https://github.com/CycloneDX/cyclonedx-python-lib/pull/1099) — feat/buf?: XML (de)serialization of `Ikev2TransformTypes` bom-ref lists (opened 2026-12-15)
+- [CycloneDX/cyclonedx-python-lib #1099](https://github.com/CycloneDX/cyclonedx-python-lib/pull/1099) — feat: XML (de)serialization of `Ikev2TransformTypes` bom-ref lists (opened 2026-12-15)
 
 <!-- upstream:end -->
 
