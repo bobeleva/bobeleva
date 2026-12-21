@@ -31,7 +31,7 @@ Pull requests to projects I don't own, listed from the GitHub API by a nightly j
 - [pysmt/pysmt #916](https://github.com/pysmt/pysmt/pull/916) — Stop get\_values() recursing in SmtLibBasicSolver (#904) (merged 2026-12-15)
 - [boxed/mutmut #692](https://github.com/boxed/mutmut/pull/692) — fix(trampoline): keep \_\_defaults\_\_ and \_\_kwdefaults\_\_ of mutated functions (merged 2026-12-14)
 
-*Open*
+<details><summary>Open (17)</summary>
 
 - [aboutcode-org/scancode-toolkit #5674](https://github.com/aboutcode-org/scancode-toolkit/pull/5674) — Include top-level dependencies in CycloneDX output #3878 (opened 2026-12-21)
 - [XML-Security/signxml #358](https://github.com/XML-Security/signxml/pull/358) — Raise InvalidInput when an RSA or EC key does not match the signature method (opened 2026-12-21)
@@ -50,6 +50,8 @@ Pull requests to projects I don't own, listed from the GitHub API by a nightly j
 - [openvex/vexctl #533](https://github.com/openvex/vexctl/pull/533) — Pin undated statements to the document timestamp in `vexctl add` (opened 2026-12-16)
 - [spdx/tools-python #927](https://github.com/spdx/tools-python/pull/927) — \[issue-926\] fix rdf parser: parse package homepage "NOASSERTION" and "NONE" correctly (opened 2026-12-15)
 - [CycloneDX/cyclonedx-python-lib #1099](https://github.com/CycloneDX/cyclonedx-python-lib/pull/1099) — feat: XML (de)serialization of `Ikev2TransformTypes` bom-ref lists (opened 2026-12-15)
+
+</details>
 
 <!-- upstream:end -->
 

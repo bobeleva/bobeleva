@@ -58,15 +58,19 @@ def section(prs):
         else:
             closed.append((pr["closed_at"], pr))
     out = [START, "", "Pull requests to projects I don't own, listed from the GitHub API by a nightly job."]
-    for name, verb, group in (
-        ("Merged", "merged", merged),
-        ("Open", "opened", opened),
-        ("Closed without merge", "closed", closed),
+    for name, verb, group, folded in (
+        ("Merged", "merged", merged, False),
+        ("Open", "opened", opened, True),
+        ("Closed without merge", "closed", closed, True),
     ):
         if not group:
             continue
-        out += ["", f"*{name}*", ""]
-        out += [line(pr, verb, date) for date, pr in sorted(group, key=lambda g: g[0], reverse=True)]
+        lines = [line(pr, verb, date) for date, pr in sorted(group, key=lambda g: g[0], reverse=True)]
+        if folded:
+            # Only merged work is shown in full; the rest stays one click away.
+            out += ["", f"<details><summary>{name} ({len(lines)})</summary>", ""] + lines + ["", "</details>"]
+        else:
+            out += ["", f"*{name}*", ""] + lines
     out += ["", END]
     return "\n".join(out)
 
