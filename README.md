@@ -1,19 +1,20 @@
-Since 2012 my work has been checking systems against what is said about them: first as a test engineer signing off
-releases, then building and leading quality functions at VK, in Yandex Advertising and at JetBrains. From January
-2027 I take the same check into deals. Technical due diligence: what it is likely to cost the buyer to fix the
-code, the infrastructure and the gaps in the team, and where each finding lands in the deal: the price, conditions
-to close, indemnities and warranties, an earn-out or the 100-day plan. I work for the buyer, not the deal.
+Since 2012 my work has been verifying systems against what is claimed for them: first as a test engineer signing
+off releases, then building and leading quality functions at VK, in Yandex Advertising and at JetBrains. From
+January 2027 I do the same in deals. Technical due diligence: what it is likely to cost the buyer to fix the code,
+the infrastructure and the gaps in the team, and where each finding lands in the deal: the price, conditions to
+close, indemnities and warranties, an earn-out or the 100-day plan. I work for the buyer, not the deal.
 
 **My repositories**
 
-- [planted](https://github.com/bobeleva/planted): a ground-truth bench for scanners that inventory
-  cryptography. Nine cases (TLS servers, keys on disk, Java keystores, Kubernetes Secrets, ConfigMaps and a
-  kubeconfig, Python and Node code) with known keys, certificates and settings planted in them; a scanner's
-  findings are scored against what is actually there.
-- [tabla](https://github.com/bobeleva/tabla.tech): the sample due diligence memo from
-  [rotormachine.com](https://rotormachine.com) (the target in it is fictional) kept as data. Findings, fix
-  costs and deal routes are records; the figures and lists the memo derives are rebuilt from them, and CI
-  fails when one differs from the memo.
+- [planted](https://github.com/bobeleva/planted): known keys, certificates and settings planted in nine cases (TLS
+  servers, keys on disk, Java keystores, Kubernetes Secrets, ConfigMaps and a kubeconfig, Python and Node code), each
+  checked inside its image. A scanner's findings are scored by what it found and where. v0 measures what a tool
+  finds, not what it invents: there are no decoys yet, so the scores do not rank tools.
+- [tabla](https://github.com/bobeleva/tabla.tech): the evidence of a case kept as a journal, designed so that the
+  handling of evidence can be shown to be forensically sound: every record, file and copy given out is a signed,
+  chained event, and a point over the journals can be stamped by a time-stamping authority. Its first case is the
+  sample due diligence memo from [rotormachine.com](https://rotormachine.com) (the target in it is fictional); the
+  figures the memo derives are rebuilt from the records, and CI fails when one differs.
 
 **Upstream**
 
