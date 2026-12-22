@@ -26,6 +26,7 @@ Pull requests to projects I don't own, listed from the GitHub API by a nightly j
 
 *Merged*
 
+- [XML-Security/signxml #358](https://github.com/XML-Security/signxml/pull/358) — Raise InvalidInput when an RSA or EC key does not match the signature method (merged 2026-12-21)
 - [cbomkit/cbomkit-theia #299](https://github.com/cbomkit/cbomkit-theia/pull/299) — fix(certificates): read TRUSTED and X509 CERTIFICATE PEM blocks (merged 2026-12-18)
 - [cbomkit/cbomkit-theia #297](https://github.com/cbomkit/cbomkit-theia/pull/297) — fix(pem): find PEM blocks embedded in YAML and JSON (merged 2026-12-18)
 - [XML-Security/signxml #313](https://github.com/XML-Security/signxml/pull/313) — Name exclusive c14n in XAdES SignedProperties and KeyInfo references (merged 2026-12-18)
@@ -34,8 +35,8 @@ Pull requests to projects I don't own, listed from the GitHub API by a nightly j
 
 <details><summary>Open (17)</summary>
 
+- [NVIDIA/garak #2736](https://github.com/NVIDIA/garak/pull/2736) — Record detectors that fail to load in the report and digest (opened 2026-12-22)
 - [aboutcode-org/scancode-toolkit #5674](https://github.com/aboutcode-org/scancode-toolkit/pull/5674) — Include top-level dependencies in CycloneDX output #3878 (opened 2026-12-21)
-- [XML-Security/signxml #358](https://github.com/XML-Security/signxml/pull/358) — Raise InvalidInput when an RSA or EC key does not match the signature method (opened 2026-12-21)
 - [LibraryOfCongress/bagit-python #214](https://github.com/LibraryOfCongress/bagit-python/pull/214) — Select the Ruff rules explicitly so the CI lint job passes (opened 2026-12-21)
 - [prowler-cloud/prowler #13881](https://github.com/prowler-cloud/prowler/pull/13881) — fix(aws): correct the title and links of kms\_key\_not\_publicly\_accessible (opened 2026-12-19)
 - [npm/cli #10492](https://github.com/npm/cli/pull/10492) — fix(sbom): make SPDX output pass SPDX 2.3 validation (opened 2026-12-18)
