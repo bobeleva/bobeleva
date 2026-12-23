@@ -33,8 +33,9 @@ Pull requests to projects I don't own, listed from the GitHub API by a nightly j
 - [pysmt/pysmt #916](https://github.com/pysmt/pysmt/pull/916) — Stop get\_values() recursing in SmtLibBasicSolver (#904) (merged 2026-12-15)
 - [boxed/mutmut #692](https://github.com/boxed/mutmut/pull/692) — fix(trampoline): keep \_\_defaults\_\_ and \_\_kwdefaults\_\_ of mutated functions (merged 2026-12-14)
 
-<details><summary>Open (17)</summary>
+<details><summary>Open (18)</summary>
 
+- [aboutcode-org/scancode-toolkit #5701](https://github.com/aboutcode-org/scancode-toolkit/pull/5701) — Report Maven compile dependencies as runtime and not optional (opened 2026-12-23)
 - [NVIDIA/garak #2736](https://github.com/NVIDIA/garak/pull/2736) — Record detectors that fail to load in the report and digest (opened 2026-12-22)
 - [aboutcode-org/scancode-toolkit #5674](https://github.com/aboutcode-org/scancode-toolkit/pull/5674) — Include top-level dependencies in CycloneDX output #3878 (opened 2026-12-21)
 - [LibraryOfCongress/bagit-python #214](https://github.com/LibraryOfCongress/bagit-python/pull/214) — Select the Ruff rules explicitly so the CI lint job passes (opened 2026-12-21)
