@@ -12,7 +12,7 @@ close, indemnities and warranties, an earn-out or the 100-day plan. I work for t
   a tool finds, not what it invents: there are no decoys yet, so the scores do not rank tools.
 - [tabla](https://github.com/bobeleva/tabla.tech): the evidence of a case kept as a journal, designed so that the
   handling of evidence can be shown to be forensically sound: every record, file and copy given out is a signed,
-  chained event, and a checkpoint across the journals can be stamped by a time-stamping authority. Its first case is
+  chained event, and a checkpoint across the journals can be stamped by a time-stamping authority. Its public sample is
   the sample due diligence memo from [rotormachine.com](https://rotormachine.com) (the target in it is fictional);
   the figures the memo derives are rebuilt from the records, and CI fails when one differs.
 
@@ -67,7 +67,7 @@ Claude did.
 
 "Who checked it?" is the question I have put to every system I signed off, so here is my answer for this work.
 Before a maintainer sees a change, it is reproduced on the project's current code, run through the project's
-own tests and checked by a separate review session that has not seen the work and tries to refute it. Then I
+tests that cover it and checked by a separate review session that has not seen the work and tries to refute it. Then I
 read the final text.
 
 [rotormachine.com](https://rotormachine.com)
