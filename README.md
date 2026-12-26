@@ -9,7 +9,7 @@ What follows is that work in the open: a journal that keeps evidence so a verdic
 
 **Upstream**
 
-Made with Claude; see *Who checked it?* below.
+Made with Claude; see *Working with Claude* below.
 
 <!-- upstream:start -->
 
@@ -59,10 +59,16 @@ Pull requests to projects I don't own, listed from the GitHub API by a nightly j
 
 <!-- upstream:end -->
 
-**Claude wrote the code. Who checked it?**
+**Working with Claude**
 
-That is the question I have put to every system I signed off, so here is my answer for this work. Before a maintainer sees a change, it is reproduced on the project's current code and run through the project's tests that cover it. A separate Claude session, which took no part in writing it, then tries to refute it. I read the final text last.
+Here and upstream I work with Claude, an AI coding assistant, as a partner. We choose the problems together,
+and I set what counts as checked; Claude writes the code, the tests and the descriptions; nothing goes out
+until I have read it, and I answer for it under my name. Each upstream pull request says in its body what
+Claude did.
 
-Here and upstream I work with Claude, an AI coding assistant, as a partner. We choose the problems together, and I set what counts as checked; Claude writes the code, the tests and the descriptions; nothing goes out until I have read it, and I answer for it under my name. Each upstream pull request says in its body what Claude did.
+"Who checked it?" is the question I have put to every system I signed off, so here is my answer for this work.
+Before a maintainer sees a change, it is reproduced on the project's current code, run through the project's
+tests that cover it and checked by a separate review session that has not seen the work and tries to refute it. Then I
+read the final text.
 
 [rotormachine.com](https://rotormachine.com)
