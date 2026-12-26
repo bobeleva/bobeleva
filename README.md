@@ -1,8 +1,5 @@
 Since 2012 my work has been verifying systems against what is claimed for them: first as a test engineer signing
-off releases, then building and leading quality functions at VK, in Yandex Advertising and at JetBrains. From
-January 2027 I do the same in deals. Technical due diligence: what it is likely to cost the buyer to fix the code,
-the infrastructure and the gaps in the team, and where each finding lands in the deal: the price, conditions to
-close, indemnities and warranties, an earn-out or the 100-day plan. I work for the buyer, not the deal.
+off releases, then building and leading quality functions at VK, in Yandex Advertising and at JetBrains.
 
 **My repositories**
 
