@@ -1,6 +1,6 @@
-Test engineer from 2012, signing off releases; then built and led quality functions at VK, in Yandex Advertising and at JetBrains.
+Everything below is in the open: a journal that keeps evidence so a verdict can be rebuilt, a bench that tests scanners against answers known in advance, and pull requests merged into other people's projects.
 
-What follows is that work in the open: a journal that keeps evidence so a verdict can be rebuilt, a bench that tests scanners against answers known in advance, and pull requests merged into other people's projects.
+It comes from signing off systems since 2012: first as a test engineer, then building and leading quality functions at VK, in Yandex Advertising and at JetBrains.
 
 **My repositories**
 
