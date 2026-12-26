@@ -16,6 +16,10 @@ Pull requests to projects I don't own, listed from the GitHub API by a nightly j
 
 *Merged*
 
+- [intuitem/ciso-assistant-community #5705](https://github.com/intuitem/ciso-assistant-community/pull/5705) — fix(mapping): show the annotation of a mapping link in the audit (merged 2026-12-26)
+- [intuitem/ciso-assistant-community #5704](https://github.com/intuitem/ciso-assistant-community/pull/5704) — feat(lib): add NCA CSCC-2:2026, in English and Arabic (merged 2026-12-26)
+- [intuitem/ciso-assistant-community #5703](https://github.com/intuitem/ciso-assistant-community/pull/5703) — feat(lib): map NCA ECC-1:2018 to ECC-2:2024 (merged 2026-12-26)
+- [intuitem/ciso-assistant-community #5702](https://github.com/intuitem/ciso-assistant-community/pull/5702) — feat(lib): map NCA CCC-1:2020 to CCC-2:2024 (merged 2026-12-26)
 - [intuitem/ciso-assistant-community #5685](https://github.com/intuitem/ciso-assistant-community/pull/5685) — feat(library): add NCA CCC-2:2024, Saudi Arabia's cloud cybersecurity controls (merged 2026-12-25)
 - [XML-Security/signxml #358](https://github.com/XML-Security/signxml/pull/358) — Raise InvalidInput when an RSA or EC key does not match the signature method (merged 2026-12-21)
 - [cbomkit/cbomkit-theia #299](https://github.com/cbomkit/cbomkit-theia/pull/299) — fix(certificates): read TRUSTED and X509 CERTIFICATE PEM blocks (merged 2026-12-18)
@@ -24,12 +28,11 @@ Pull requests to projects I don't own, listed from the GitHub API by a nightly j
 - [pysmt/pysmt #916](https://github.com/pysmt/pysmt/pull/916) — Stop get\_values() recursing in SmtLibBasicSolver (#904) (merged 2026-12-15)
 - [boxed/mutmut #692](https://github.com/boxed/mutmut/pull/692) — fix(trampoline): keep \_\_defaults\_\_ and \_\_kwdefaults\_\_ of mutated functions (merged 2026-12-14)
 
-<details><summary>Open (24)</summary>
+<details><summary>Open (23)</summary>
 
-- [intuitem/ciso-assistant-community #5705](https://github.com/intuitem/ciso-assistant-community/pull/5705) — fix(mapping): show the annotation of a mapping link in the audit (opened 2026-12-26)
-- [intuitem/ciso-assistant-community #5704](https://github.com/intuitem/ciso-assistant-community/pull/5704) — feat(lib): add NCA CSCC-2:2026, in English and Arabic (opened 2026-12-26)
-- [intuitem/ciso-assistant-community #5703](https://github.com/intuitem/ciso-assistant-community/pull/5703) — feat(lib): map NCA ECC-1:2018 to ECC-2:2024 (opened 2026-12-26)
-- [intuitem/ciso-assistant-community #5702](https://github.com/intuitem/ciso-assistant-community/pull/5702) — feat(lib): map NCA CCC-1:2020 to CCC-2:2024 (opened 2026-12-26)
+- [intuitem/ciso-assistant-community #5712](https://github.com/intuitem/ciso-assistant-community/pull/5712) — fix(i18n): show Arabic and Urdu descriptions from right to left (opened 2026-12-26)
+- [intuitem/ciso-assistant-community #5708](https://github.com/intuitem/ciso-assistant-community/pull/5708) — feat(mapping): show the description of a mapping before it is applied (opened 2026-12-26)
+- [intuitem/ciso-assistant-community #5706](https://github.com/intuitem/ciso-assistant-community/pull/5706) — feat(lib): map NCA CSCC-1:2019 to CSCC-2:2026 (opened 2026-12-26)
 - [open-quantum-safe/liboqs-python #181](https://github.com/open-quantum-safe/liboqs-python/pull/181) — Keep repr() working after free() (opened 2026-12-25)
 - [kz26/PyExcelerate #363](https://github.com/kz26/PyExcelerate/pull/363) — Raise on save for characters that XML does not allow (opened 2026-12-24)
 - [aboutcode-org/scancode-toolkit #5701](https://github.com/aboutcode-org/scancode-toolkit/pull/5701) — Report Maven compile dependencies as runtime and not optional (opened 2026-12-23)
