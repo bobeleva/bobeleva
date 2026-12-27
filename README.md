@@ -29,8 +29,9 @@ Pull requests to projects I don't own, listed from the GitHub API by a nightly j
 - [pysmt/pysmt #916](https://github.com/pysmt/pysmt/pull/916) — Stop get\_values() recursing in SmtLibBasicSolver (#904) (merged 2026-12-15)
 - [boxed/mutmut #692](https://github.com/boxed/mutmut/pull/692) — fix(trampoline): keep \_\_defaults\_\_ and \_\_kwdefaults\_\_ of mutated functions (merged 2026-12-14)
 
-<details><summary>Open (23)</summary>
+<details><summary>Open (24)</summary>
 
+- [intuitem/ciso-assistant-community #5717](https://github.com/intuitem/ciso-assistant-community/pull/5717) — fix(mapping): take the path that maps the most requirements (opened 2026-12-26)
 - [intuitem/ciso-assistant-community #5712](https://github.com/intuitem/ciso-assistant-community/pull/5712) — fix(i18n): show Arabic and Urdu descriptions from right to left (opened 2026-12-26)
 - [intuitem/ciso-assistant-community #5708](https://github.com/intuitem/ciso-assistant-community/pull/5708) — feat(mapping): show the description of a mapping before it is applied (opened 2026-12-26)
 - [intuitem/ciso-assistant-community #5706](https://github.com/intuitem/ciso-assistant-community/pull/5706) — feat(lib): map NCA CSCC-1:2019 to CSCC-2:2026 (opened 2026-12-26)
