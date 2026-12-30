@@ -35,7 +35,7 @@ Pull requests to projects I don't own, listed from the GitHub API by a nightly j
 - [pysmt/pysmt #916](https://github.com/pysmt/pysmt/pull/916) — Stop get\_values() recursing in SmtLibBasicSolver (#904) (merged 2026-12-15)
 - [boxed/mutmut #692](https://github.com/boxed/mutmut/pull/692) — fix(trampoline): keep \_\_defaults\_\_ and \_\_kwdefaults\_\_ of mutated functions (merged 2026-12-14)
 
-<details><summary>Open (27)</summary>
+<details><summary>Open (26)</summary>
 
 - [linuxscout/pyarabic #135](https://github.com/linuxscout/pyarabic/pull/135) — Fix the normalize\_alef() docstring (opened 2026-12-28)
 - [apache/poi #1803](https://github.com/apache/poi/pull/1803) — HWPF: give each part of a multilevel list number the format of its level (opened 2026-12-28)
@@ -43,7 +43,6 @@ Pull requests to projects I don't own, listed from the GitHub API by a nightly j
 - [apache/poi #1798](https://github.com/apache/poi/pull/1798) — XWPF: an on/off element without a value is on, and one set to false is off (opened 2026-12-28)
 - [apache/poi #1797](https://github.com/apache/poi/pull/1797) — XWPFRun: a form check box shows the state it was left in, not its default (opened 2026-12-28)
 - [cbomkit/cbomkit #502](https://github.com/cbomkit/cbomkit/pull/502) — CLI: Test a mixed P-256 and ML-DSA JWK Set in directory and image scans (opened 2026-12-28)
-- [CycloneDX/cyclonedx-node-npm #1557](https://github.com/CycloneDX/cyclonedx-node-npm/pull/1557) — fix: keep the case of npm package names in PURLs (opened 2026-12-28)
 - [open-quantum-safe/liboqs-python #181](https://github.com/open-quantum-safe/liboqs-python/pull/181) — Keep repr() working after free() (opened 2026-12-25)
 - [kz26/PyExcelerate #363](https://github.com/kz26/PyExcelerate/pull/363) — Raise on save for characters that XML does not allow (opened 2026-12-24)
 - [aboutcode-org/scancode-toolkit #5701](https://github.com/aboutcode-org/scancode-toolkit/pull/5701) — Report Maven compile dependencies as runtime and not optional (opened 2026-12-23)
@@ -64,6 +63,12 @@ Pull requests to projects I don't own, listed from the GitHub API by a nightly j
 - [openvex/vexctl #533](https://github.com/openvex/vexctl/pull/533) — Pin undated statements to the document timestamp in `vexctl add` (opened 2026-12-16)
 - [spdx/tools-python #927](https://github.com/spdx/tools-python/pull/927) — \[issue-926\] fix rdf parser: parse package homepage "NOASSERTION" and "NONE" correctly (opened 2026-12-15)
 - [CycloneDX/cyclonedx-python-lib #1099](https://github.com/CycloneDX/cyclonedx-python-lib/pull/1099) — feat: XML (de)serialization of `Ikev2TransformTypes` bom-ref lists (opened 2026-12-15)
+
+</details>
+
+<details><summary>Closed without merge (1)</summary>
+
+- [CycloneDX/cyclonedx-node-npm #1557](https://github.com/CycloneDX/cyclonedx-node-npm/pull/1557) — fix: keep the case of npm package names in PURLs (closed 2026-12-29)
 
 </details>
 
