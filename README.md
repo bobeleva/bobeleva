@@ -35,8 +35,12 @@ Pull requests to projects I don't own, listed from the GitHub API by a nightly j
 - [pysmt/pysmt #916](https://github.com/pysmt/pysmt/pull/916) — Stop get\_values() recursing in SmtLibBasicSolver (#904) (merged 2026-12-15)
 - [boxed/mutmut #692](https://github.com/boxed/mutmut/pull/692) — fix(trampoline): keep \_\_defaults\_\_ and \_\_kwdefaults\_\_ of mutated functions (merged 2026-12-14)
 
-<details><summary>Open (26)</summary>
+<details><summary>Open (30)</summary>
 
+- [apache/tika #3816](https://github.com/apache/tika/pull/3816) — \[TIKA-5155\] doc: count blank paragraphs in numbered lists (opened 2026-12-31)
+- [apache/tika #3815](https://github.com/apache/tika/pull/3815) — \[TIKA-5154\] docx: do not count an empty paragraph that holds only a section break (opened 2026-12-31)
+- [apache/tika #3814](https://github.com/apache/tika/pull/3814) — \[TIKA-5152\] Fix doc and docx list numbers after z, after 09 and in legal numbering (opened 2026-12-30)
+- [aboutcode-org/license-expression #150](https://github.com/aboutcode-org/license-expression/pull/150) — Update license list to SPDX 3.29 #118 (opened 2026-12-30)
 - [linuxscout/pyarabic #135](https://github.com/linuxscout/pyarabic/pull/135) — Fix the normalize\_alef() docstring (opened 2026-12-28)
 - [apache/poi #1803](https://github.com/apache/poi/pull/1803) — HWPF: give each part of a multilevel list number the format of its level (opened 2026-12-28)
 - [apache/poi #1800](https://github.com/apache/poi/pull/1800) — HWPF: apply paragraph properties inherited from the base style (opened 2026-12-28)
