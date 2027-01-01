@@ -17,6 +17,7 @@ Pull requests to projects I don't own, listed from the GitHub API by a nightly j
 
 *Merged*
 
+- [cbomkit/cbomkit #502](https://github.com/cbomkit/cbomkit/pull/502) — CLI: Test a mixed P-256 and ML-DSA JWK Set in directory and image scans (merged 2026-12-31)
 - [intuitem/ciso-assistant-community #5712](https://github.com/intuitem/ciso-assistant-community/pull/5712) — fix(i18n): show Arabic and Urdu descriptions from right to left (merged 2026-12-28)
 - [intuitem/ciso-assistant-community #5717](https://github.com/intuitem/ciso-assistant-community/pull/5717) — fix(mapping): count only assessable requirements when choosing the path
  (merged 2026-12-28)
@@ -35,7 +36,7 @@ Pull requests to projects I don't own, listed from the GitHub API by a nightly j
 - [pysmt/pysmt #916](https://github.com/pysmt/pysmt/pull/916) — Stop get\_values() recursing in SmtLibBasicSolver (#904) (merged 2026-12-15)
 - [boxed/mutmut #692](https://github.com/boxed/mutmut/pull/692) — fix(trampoline): keep \_\_defaults\_\_ and \_\_kwdefaults\_\_ of mutated functions (merged 2026-12-14)
 
-<details><summary>Open (30)</summary>
+<details><summary>Open (29)</summary>
 
 - [apache/tika #3816](https://github.com/apache/tika/pull/3816) — \[TIKA-5155\] doc: count blank paragraphs in numbered lists (opened 2026-12-31)
 - [apache/tika #3815](https://github.com/apache/tika/pull/3815) — \[TIKA-5154\] docx: do not count an empty paragraph that holds only a section break (opened 2026-12-31)
@@ -46,7 +47,6 @@ Pull requests to projects I don't own, listed from the GitHub API by a nightly j
 - [apache/poi #1800](https://github.com/apache/poi/pull/1800) — HWPF: apply paragraph properties inherited from the base style (opened 2026-12-28)
 - [apache/poi #1798](https://github.com/apache/poi/pull/1798) — XWPF: an on/off element without a value is on, and one set to false is off (opened 2026-12-28)
 - [apache/poi #1797](https://github.com/apache/poi/pull/1797) — XWPFRun: a form check box shows the state it was left in, not its default (opened 2026-12-28)
-- [cbomkit/cbomkit #502](https://github.com/cbomkit/cbomkit/pull/502) — CLI: Test a mixed P-256 and ML-DSA JWK Set in directory and image scans (opened 2026-12-28)
 - [open-quantum-safe/liboqs-python #181](https://github.com/open-quantum-safe/liboqs-python/pull/181) — Keep repr() working after free() (opened 2026-12-25)
 - [kz26/PyExcelerate #363](https://github.com/kz26/PyExcelerate/pull/363) — Raise on save for characters that XML does not allow (opened 2026-12-24)
 - [aboutcode-org/scancode-toolkit #5701](https://github.com/aboutcode-org/scancode-toolkit/pull/5701) — Report Maven compile dependencies as runtime and not optional (opened 2026-12-23)
