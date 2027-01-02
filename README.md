@@ -17,6 +17,9 @@ Pull requests to projects I don't own, listed from the GitHub API by a nightly j
 
 *Merged*
 
+- [intuitem/ciso-assistant-community #5814](https://github.com/intuitem/ciso-assistant-community/pull/5814) — feat(lib): add the arabic text to nca ecc-1:2018 (merged 2027-01-01)
+- [intuitem/ciso-assistant-community #5815](https://github.com/intuitem/ciso-assistant-community/pull/5815) — feat(lib): add the arabic text to nca ccc-1:2020 (merged 2027-01-01)
+- [intuitem/ciso-assistant-community #5811](https://github.com/intuitem/ciso-assistant-community/pull/5811) — fix(lib): complete article 21(1) in the nis 2 directive library and update its workbook (merged 2027-01-01)
 - [cbomkit/cbomkit #502](https://github.com/cbomkit/cbomkit/pull/502) — CLI: Test a mixed P-256 and ML-DSA JWK Set in directory and image scans (merged 2026-12-31)
 - [intuitem/ciso-assistant-community #5712](https://github.com/intuitem/ciso-assistant-community/pull/5712) — fix(i18n): show Arabic and Urdu descriptions from right to left (merged 2026-12-28)
 - [intuitem/ciso-assistant-community #5717](https://github.com/intuitem/ciso-assistant-community/pull/5717) — fix(mapping): count only assessable requirements when choosing the path
@@ -36,8 +39,10 @@ Pull requests to projects I don't own, listed from the GitHub API by a nightly j
 - [pysmt/pysmt #916](https://github.com/pysmt/pysmt/pull/916) — Stop get\_values() recursing in SmtLibBasicSolver (#904) (merged 2026-12-15)
 - [boxed/mutmut #692](https://github.com/boxed/mutmut/pull/692) — fix(trampoline): keep \_\_defaults\_\_ and \_\_kwdefaults\_\_ of mutated functions (merged 2026-12-14)
 
-<details><summary>Open (29)</summary>
+<details><summary>Open (31)</summary>
 
+- [intuitem/ciso-assistant-community #5819](https://github.com/intuitem/ciso-assistant-community/pull/5819) — feat(lib): add the arabic text to nca otcc-1:2022 (opened 2027-01-01)
+- [intuitem/ciso-assistant-community #5812](https://github.com/intuitem/ciso-assistant-community/pull/5812) — feat(lib): add the arabic text to nca cscc-1:2019 (opened 2027-01-01)
 - [apache/tika #3816](https://github.com/apache/tika/pull/3816) — \[TIKA-5155\] doc: count blank paragraphs in numbered lists (opened 2026-12-31)
 - [apache/tika #3815](https://github.com/apache/tika/pull/3815) — \[TIKA-5154\] docx: do not count an empty paragraph that holds only a section break (opened 2026-12-31)
 - [apache/tika #3814](https://github.com/apache/tika/pull/3814) — \[TIKA-5152\] Fix doc and docx list numbers after z, after 09 and in legal numbering (opened 2026-12-30)
@@ -70,8 +75,9 @@ Pull requests to projects I don't own, listed from the GitHub API by a nightly j
 
 </details>
 
-<details><summary>Closed without merge (1)</summary>
+<details><summary>Closed without merge (2)</summary>
 
+- [intuitem/ciso-assistant-community #5813](https://github.com/intuitem/ciso-assistant-community/pull/5813) — fix(lib): move the lead sentence of ecc-1 control 4-2-3 back to 4-2-3 (closed 2027-01-01)
 - [CycloneDX/cyclonedx-node-npm #1557](https://github.com/CycloneDX/cyclonedx-node-npm/pull/1557) — fix: keep the case of npm package names in PURLs (closed 2026-12-29)
 
 </details>
